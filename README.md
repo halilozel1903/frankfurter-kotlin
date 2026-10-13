@@ -91,10 +91,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter:1.0.0")
+    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter:1.0.1")
 
     // Optional: Compose helpers (load states, rate chart, currency flags).
-    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter-compose:1.0.0")
+    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter-compose:1.0.1")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
     implementation("io.ktor:ktor-client-okhttp:3.6.0")
