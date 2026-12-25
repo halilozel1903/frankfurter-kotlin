@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/frankfurter-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/frankfurter-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/frankfurter-kotlin"><img src="https://jitpack.io/v/halilozel1903/frankfurter-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Frankfurter-v1-0F4A39" alt="Frankfurter API v1">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
   <img src="https://img.shields.io/badge/Wear%20OS-Compose%20Material%203-4285F4?logo=wearos&logoColor=white" alt="Compose for Wear OS, Material 3">
@@ -91,13 +91,13 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter:1.0.1")
+    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter:1.1.0")
 
     // Optional: Compose helpers (load states, rate chart, currency flags).
-    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter-compose:1.0.1")
+    implementation("com.github.halilozel1903.frankfurter-kotlin:frankfurter-compose:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -233,6 +233,17 @@ Lists use `TransformingLazyColumn` in a `ScreenScaffold`, so items morph at the 
 ## Credits
 
 Exchange rates by [Frankfurter](https://frankfurter.dev) ([source](https://github.com/lineofflight/frankfurter)), which tracks reference rates published by the European Central Bank. This library is not affiliated with Frankfurter or the ECB. Rates are for information, not for trading.
+
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.2 or higher
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 

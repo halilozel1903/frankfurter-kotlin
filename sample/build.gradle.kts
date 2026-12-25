@@ -5,14 +5,16 @@ plugins {
 
 android {
     namespace = "io.github.halilozel1903.frankfurter.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "io.github.halilozel1903.frankfurter.sample"
         minSdk = 30
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.1.0"
     }
 
     compileOptions {

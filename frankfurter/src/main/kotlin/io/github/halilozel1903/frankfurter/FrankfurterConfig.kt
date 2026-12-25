@@ -49,7 +49,7 @@ public class FrankfurterConfig internal constructor() {
     public var clock: Clock = Clock.systemUTC()
 
     /** Sent with every request. */
-    public var userAgent: String = "frankfurter-kotlin/1.0.0 (+https://github.com/halilozel1903/frankfurter-kotlin)"
+    public var userAgent: String = "frankfurter-kotlin/1.1.0 (+https://github.com/halilozel1903/frankfurter-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 20_000
